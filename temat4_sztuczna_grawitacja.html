@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sztuczna grawitacja w filmach sci-fi – co jest możliwe, a co nie?</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #0a0e1a;
+      color: #dce8f5;
+      line-height: 1.75;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1040 0%, #0d2060 60%, #0a3080 100%);
+      padding: 52px 24px 40px;
+      text-align: center;
+      border-bottom: 2px solid #2a4080;
+    }
+    header h1 { font-size: 1.95rem; font-weight: 800; color: #e8f4ff; margin-bottom: 10px; }
+    header p { font-size: 1rem; color: #90b8e0; }
+
+    .badges {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 12px; margin-top: 22px;
+    }
+    .badge {
+      background: rgba(100,160,255,0.12);
+      border: 1px solid rgba(100,160,255,0.3);
+      border-radius: 20px;
+      padding: 7px 16px;
+      font-size: 0.85rem;
+      color: #a8cdf0;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 60px;
+    }
+
+    .card {
+      background: #111828;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.4);
+      border-left: 5px solid #3a7bd5;
+    }
+
+    .card.green { border-left-color: #2ecc71; }
+    .card.red   { border-left-color: #e74c3c; }
+    .card.yellow{ border-left-color: #f0c040; }
+
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #7eb8f0;
+      margin-bottom: 14px;
+    }
+    .card.green h2 { color: #2ecc71; }
+    .card.red   h2 { color: #e74c3c; }
+    .card.yellow h2 { color: #f0c040; }
+
+    .card p { margin-bottom: 12px; font-size: 0.96rem; color: #c8ddf0; }
+    .card p:last-child { margin-bottom: 0; }
+
+    .formula {
+      background: #0d1830;
+      border-left: 4px solid #3a7bd5;
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-family: 'Courier New', monospace;
+      font-size: 0.97rem;
+      color: #90c8ff;
+      margin: 14px 0;
+    }
+
+    .highlight { color: #7eb8f0; font-weight: 700; }
+    .highlight.green { color: #2ecc71; }
+    .highlight.red   { color: #e74c3c; }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      font-size: 0.91rem;
+    }
+    .compare-table th {
+      padding: 11px 14px;
+      text-align: left;
+      color: #a8cdf0;
+      border-bottom: 2px solid #2a4060;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .compare-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #1e2d48;
+      color: #c0d8f0;
+    }
+    .compare-table tr:nth-child(even) td { background: #0f1a2e; }
+
+    .fact { color: #2ecc71; font-weight: 700; }
+    .fiction { color: #e74c3c; font-weight: 700; }
+    .partial { color: #f0c040; font-weight: 700; }
+
+    footer {
+      background: #060b14;
+      color: #5a7a9a;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.82rem;
+      line-height: 2;
+      border-top: 1px solid #1a2a3a;
+    }
+    footer strong { color: #7a9ab8; display: block; margin-bottom: 6px; }
+    footer a { color: #4a88c0; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    @media(max-width:580px){
+      header h1 { font-size: 1.35rem; }
+      .card { padding: 20px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🚀 Sztuczna grawitacja w filmach science-fiction</h1>
+  <p>Co jest możliwe, a co nie? Fizyka kontra Hollywood</p>
+  <div class="badges">
+    <span class="badge">🌀 Siła odśrodkowa</span>
+    <span class="badge">🛸 Stacje kosmiczne</span>
+    <span class="badge">🎬 Filmy i gry</span>
+    <span class="badge">✅ Fakty vs ❌ Fikcja</span>
+  </div>
+</header>
+
+<main>
+
+  <div class="card">
+    <h2>🌍 Dlaczego grawitacja w kosmosie jest problemem?</h2>
+    <p>Astronauci na Międzynarodowej Stacji Kosmicznej (ISS) unoszą się swobodnie – nie dlatego, że grawitacja tam nie działa, ale dlatego, że stacja i wszyscy na jej pokładzie są w <span class="highlight">ciągłym swobodnym spadaniu</span> wokół Ziemi. To stan mikrograwitacji.</p>
+    <p>Długotrwały pobyt w nieważkości jest bardzo szkodliwy dla zdrowia: zanikają mięśnie i kości, pogarsza się wzrok i układ krążenia. Dlatego naukowcy szukają sposobów na <span class="highlight">sztuczną grawitację</span> dla przyszłych długich misji kosmicznych.</p>
+  </div>
+
+  <div class="card">
+    <h2>🌀 Pomysł obracających się stacji kosmicznych – jak to działa?</h2>
+    <p>Jedynym fizycznie realnym sposobem na sztuczną grawitację jest <span class="highlight">siła odśrodkowa</span>, powstająca przy ruchu obrotowym. Stacja kosmiczna w kształcie torusa (pączka) lub cylindra obracałaby się wokół własnej osi – astronauci wewnątrz byliby dociskani do zewnętrznej ścianki, tak jak pasażer samochodu w zakręcie.</p>
+    <div class="formula">
+      a = ω² · r &nbsp;&nbsp; (przyspieszenie odśrodkowe)<br>
+      gdzie: ω – prędkość kątowa, r – promień obrotu
+    </div>
+    <p>Żeby uzyskać przyspieszenie równe ziemskiemu (1 g = 9,81 m/s²), stacja o promieniu 500 m musiałaby wykonywać ok. 1,3 obrotu na minutę. Im mniejszy promień, tym szybszy obrót – i tym bardziej nieprzyjemne efekty (nudności, dezorientacja).</p>
+  </div>
+
+  <div class="card green">
+    <h2>✅ Co w filmach ZGADZA SIĘ z fizyką?</h2>
+    <p><span class="highlight green">„2001: Odyseja kosmiczna" (1968, reż. Kubrick)</span> – obracająca się stacja kosmiczna Space Station V jest jednym z najbardziej realistycznych przedstawień sztucznej grawitacji w historii kina. Projekt oparty był na prawdziwych koncepcjach inżynierskich Hermanna Noordunga i Wernhera von Brauna.</p>
+    <p><span class="highlight green">„Interstellar" (2014, reż. Nolan)</span> – Stacja Coopera to gigantyczny cylinder obracający się wokół osi, wzorowany na koncepcji „cylindra O'Neilla" z 1976 roku. Fizycy ocenili tę wizję jako zgodną z prawami fizyki.</p>
+    <p><span class="highlight green">„Marsjanin" (2015)</span> – statek Hermes ma obracający się pierścień do wytwarzania sztucznej grawitacji, co jest technicznie poprawnym rozwiązaniem.</p>
+  </div>
+
+  <div class="card red">
+    <h2>❌ Co w filmach jest FIKCJĄ?</h2>
+    <p><span class="highlight red">Włączanie i wyłączanie grawitacji przyciskiem</span> – spotykane w większości filmów (np. Star Wars, Star Trek). Jest to <strong>całkowicie niemożliwe</strong> z punktu widzenia fizyki. Grawitacji nie można wytworzyć elektrycznie ani wyłączyć jak światła.</p>
+    <p><span class="highlight red">Normalna grawitacja na płaskich statkach kosmicznych</span> – w filmach takich jak „Star Wars" czy „Star Trek" bohaterowie chodzą po podłodze płaskich statków jak na Ziemi, bez żadnego widocznego mechanizmu. W rzeczywistości byłoby to niemożliwe bez rotacji lub stałego przyspieszenia.</p>
+    <p><span class="highlight red">Natychmiastowa zmiana grawitacji</span> – nagłe odwrócenie lub zmiana siły grawitacji (popularne w grach i filmach akcji) jest sprzeczna z fizyką. Siła odśrodkowa wymaga czasu na zmianę prędkości obrotowej.</p>
+  </div>
+
+  <div class="card yellow">
+    <h2>⚡ Inne teoretyczne metody – co mówi nauka?</h2>
+    <p><span class="highlight" style="color:#f0c040">Przyspieszenie liniowe rakiety</span> – gdy rakieta przyspiesza, siła bezwładności dociska astronautów do podłogi – działa dokładnie jak grawitacja. Problem: paliwo skończy się za szybko na długich misjach.</p>
+    <p><span class="highlight" style="color:#f0c040">Pola elektromagnetyczne</span> – teoretycznie możliwe do zastosowania na ciałach zawierających metal (np. implantach), ale nie na całym ludzkim organizmie.</p>
+    <p><span class="highlight" style="color:#f0c040">Zakrzywienie przestrzeni (teoria Einsteina)</span> – manipulowanie geometrią przestrzeni jest matematycznie możliwe w teorii względności, ale wymagałoby energii nieporównanie większej niż cała produkcja energetyczna Ziemi. Pozostaje science-fiction.</p>
+  </div>
+
+  <div class="card">
+    <h2>📋 Podsumowanie: Fakty vs Fikcja</h2>
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Motyw z filmów / gier</th>
+          <th>Ocena</th>
+          <th>Wyjaśnienie</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Obracająca się stacja kosmiczna (Interstellar, 2001)</td>
+          <td><span class="fact">✅ FAKT</span></td>
+          <td>Siła odśrodkowa – fizycznie możliwe</td>
+        </tr>
+        <tr>
+          <td>Włączanie grawitacji przyciskiem (Star Wars)</td>
+          <td><span class="fiction">❌ FIKCJA</span></td>
+          <td>Grawitacja nie jest przełączalna</td>
+        </tr>
+        <tr>
+          <td>Grawitacja na przyspieszającej rakiecie</td>
+          <td><span class="fact">✅ FAKT</span></td>
+          <td>Siła bezwładności imituje grawitację</td>
+        </tr>
+        <tr>
+          <td>Chodzenie na płaskim statku bez napędu (Star Trek)</td>
+          <td><span class="fiction">❌ FIKCJA</span></td>
+          <td>Bez rotacji lub przyspieszenia niemożliwe</td>
+        </tr>
+        <tr>
+          <td>Zakrzywienie przestrzeni (Interstellar – napęd warp)</td>
+          <td><span class="partial">⚠️ TEORIA</span></td>
+          <td>Matematycznie możliwe, energetycznie nierealne</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</main>
+
+<footer>
+  <strong>Źródła informacji:</strong>
+  Wikipedia PL – <a href="https://pl.wikipedia.org/wiki/Sztuczna_grawitacja" target="_blank">Sztuczna grawitacja</a> |
+  Medianauka.pl – <a href="https://www.medianauka.pl/grawitacja" target="_blank">Grawitacja</a> |
+  Kosmonauta.net – <a href="https://kosmonauta.net/2018/09/problemy-sztucznej-grawitacji-w-kosmosie/" target="_blank">Problemy sztucznej grawitacji w kosmosie</a> |
+  Niegowic.edu.pl – <a href="https://www.niegowic.edu.pl/czy-sztuczna-grawitacja-jest-mozliwa" target="_blank">Czy sztuczna grawitacja jest możliwa?</a> |
+  Ciekawe.org – <a href="https://ciekawe.org/2015/12/23/dlaczego-kosmonauci-unosza-sie-na-stacji-kosmicznej-czy-nie-dziala-tam-grawitacja/" target="_blank">Dlaczego kosmonauci unoszą się na stacji kosmicznej?</a>
+</footer>
+
+</body>
+</html>

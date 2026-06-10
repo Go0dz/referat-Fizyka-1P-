@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jak działa hulajnoga elektryczna? – Energia, praca i moc</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f0f4fa;
+      color: #1a2a3a;
+      line-height: 1.75;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1565c0 0%, #0d3b8a 100%);
+      color: white;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; font-weight: 800; margin-bottom: 10px; }
+    header p { font-size: 1rem; opacity: 0.88; }
+
+    .badges {
+      display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 12px; margin-top: 24px;
+    }
+    .badge {
+      background: rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 8px 18px;
+      font-size: 0.88rem;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 60px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+      border-left: 5px solid #1565c0;
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #1565c0;
+      margin-bottom: 14px;
+    }
+
+    .card p { margin-bottom: 12px; font-size: 0.97rem; }
+    .card p:last-child { margin-bottom: 0; }
+
+    .formula {
+      background: #e8f0fe;
+      border-left: 4px solid #1565c0;
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-family: 'Courier New', monospace;
+      font-size: 1rem;
+      color: #0d3b8a;
+      margin: 14px 0;
+    }
+
+    .highlight { color: #1565c0; font-weight: 700; }
+
+    .grid2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .mini-card {
+      background: #eef3fc;
+      border-radius: 10px;
+      padding: 16px;
+      border: 1px solid #c5d8f8;
+    }
+    .mini-card h3 { font-size: 0.9rem; font-weight: 700; color: #0d3b8a; margin-bottom: 6px; }
+    .mini-card p { font-size: 0.88rem; margin: 0; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      font-size: 0.93rem;
+    }
+    th {
+      background: #1565c0;
+      color: white;
+      padding: 11px 14px;
+      text-align: left;
+    }
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #dde8f8;
+    }
+    tr:nth-child(even) td { background: #f4f8ff; }
+
+    footer {
+      background: #0d1f33;
+      color: #8fa8c4;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.83rem;
+      line-height: 2;
+    }
+    footer strong { color: #c5d8ee; display: block; margin-bottom: 6px; }
+    footer a { color: #6aabdf; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    @media(max-width:580px){
+      header h1 { font-size: 1.4rem; }
+      .card { padding: 20px 16px; }
+      .grid2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>⚡ Jak działa hulajnoga elektryczna?</h1>
+  <p>Energia, praca i moc w praktyce</p>
+  <div class="badges">
+    <span class="badge">🔋 Akumulator</span>
+    <span class="badge">⚙️ Silnik elektryczny</span>
+    <span class="badge">📐 Praca i moc</span>
+    <span class="badge">🏔️ Jazda pod górę</span>
+    <span class="badge">♻️ Rekuperacja</span>
+  </div>
+</header>
+
+<main>
+
+  <div class="card">
+    <h2>🔋 Jak energia z akumulatora zamienia się na pracę silnika?</h2>
+    <p>Sercem hulajnogi elektrycznej jest <span class="highlight">silnik elektryczny</span>, który przekształca energię elektryczną zgromadzoną w akumulatorze w energię mechaniczną – czyli ruch kół. Akumulatory w hulajnogach to najczęściej ogniwa <span class="highlight">litowo-jonowe (Li-Ion)</span>, zamocowane w podeście pojazdu.</p>
+    <p>Po naciśnięciu manetki gazu prąd elektryczny płynie z akumulatora do silnika. Silnik zamienia ten prąd w obroty koła – hulajnoga rusza. Zależność między energią elektryczną a pracą mechaniczną opisują wzory:</p>
+    <div class="formula">
+      W = U · I · t &nbsp;&nbsp; (energia elektryczna)<br>
+      W = F · s &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (praca mechaniczna)
+    </div>
+    <p><strong>U</strong> – napięcie [V], <strong>I</strong> – natężenie prądu [A], <strong>t</strong> – czas [s], <strong>F</strong> – siła [N], <strong>s</strong> – droga [m].</p>
+    <p>Sprawność silnika elektrycznego w hulajnodze wynosi zazwyczaj <span class="highlight">80–90%</span> – większość energii z baterii napędza pojazd, tylko niewielka część zamienia się w ciepło.</p>
+  </div>
+
+  <div class="card">
+    <h2>🏔️ Dlaczego jazda pod górę wymaga większej mocy?</h2>
+    <p>Jadąc pod górę, hulajnoga musi pokonać nie tylko tarcie i opór powietrza, ale też <span class="highlight">składową siły grawitacji</span> skierowaną wzdłuż stoku. Dlatego silnik musi wykonać znacznie więcej pracy w tym samym czasie.</p>
+    <p>Moc to praca wykonana w jednostce czasu:</p>
+    <div class="formula">P = W / t = F · v &nbsp;&nbsp; (moc = siła × prędkość)</div>
+    <p>Przy jeździe pod górę wymagana siła <strong>F</strong> jest dużo większa – rośnie więc pobór mocy i szybsze rozładowanie akumulatora. Hulajnoga o mocy 250 W na stromym podjeździe może stanąć, natomiast model 500 W+ poradzi sobie bez problemu.</p>
+    <p>Producenci zalecają: im większa masa użytkownika i bardziej pagórkowaty teren, tym wyższa moc silnika i wyższe napięcie akumulatora (np. 48 V, 500 W).</p>
+  </div>
+
+  <div class="card">
+    <h2>👤 Wpływ masy użytkownika i prędkości na zużycie energii</h2>
+    <p>Masa użytkownika bezpośrednio wpływa na energię kinetyczną pojazdu w ruchu:</p>
+    <div class="formula">Eₖ = ½ · m · v² &nbsp;&nbsp; (energia kinetyczna)</div>
+    <p>Im <span class="highlight">cięższy jeździec</span>, tym więcej energii potrzeba do rozpędzenia hulajnogi. Silnik pracuje ciężej, szybciej rozładowuje akumulator i zasięg maleje.</p>
+    <p>Podobnie działa <span class="highlight">prędkość</span>: energia kinetyczna rośnie z kwadratem prędkości (v²). Przy podwojeniu prędkości zużycie energii wzrasta <strong>czterokrotnie</strong>!</p>
+    <div class="grid2">
+      <div class="mini-card">
+        <h3>Masa 60 kg, 15 km/h</h3>
+        <p>Małe zużycie energii, długi zasięg – ekonomiczna jazda po mieście.</p>
+      </div>
+      <div class="mini-card">
+        <h3>Masa 100 kg, 25 km/h</h3>
+        <p>Znacznie większe zapotrzebowanie na moc. Konieczny silnik o wyższej mocy i pojemniejszy akumulator.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📊 Porównanie mocy różnych modeli hulajnóg</h2>
+    <p>Moc znamionowa silnika określa, ile pracy może on wykonywać w sposób ciągły bez uszkodzenia.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Klasa modelu</th>
+          <th>Moc silnika</th>
+          <th>Zasięg</th>
+          <th>Zastosowanie</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Dziecięca</td><td>120–200 W</td><td>ok. 10–15 km</td><td>Płaskie trasy, lekki użytkownik</td></tr>
+        <tr><td>Miejska (rekreacyjna)</td><td>250–350 W</td><td>ok. 20–30 km</td><td>Dojazdy do pracy</td></tr>
+        <tr><td>Mocna</td><td>500 W</td><td>ok. 35–40 km</td><td>Pagórki, większa masa</td></tr>
+        <tr><td>Sportowa / off-road</td><td>1000 W+</td><td>ok. 50–60 km</td><td>Strome wzniesienia, teren</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:14px;">W Polsce hulajnogi dopuszczone do ruchu mogą jechać maksymalnie <span class="highlight">20 km/h</span>.</p>
+  </div>
+
+  <div class="card">
+    <h2>♻️ Odzyskiwanie energii – rekuperacja</h2>
+    <p>Nowoczesne hulajnogi mają system <span class="highlight">rekuperacji energii</span>. Podczas hamowania silnik pracuje jak generator – zamienia energię kinetyczną z powrotem w elektryczną i ładuje akumulator. Zasięg może wzrosnąć nawet o kilkanaście procent.</p>
+    <p>Podstawą jest <strong>zasada zachowania energii</strong>: energia nie znika – zmienia tylko postać. Energia ruchu → energia elektryczna → ponownie energia ruchu.</p>
+  </div>
+
+</main>
+
+<footer>
+  <strong>Źródła informacji:</strong>
+  Decathlon.pl – <a href="https://www.decathlon.pl/c/htp/jak-dziala-hulajnoga-elektryczna_f2f87963-4a37-483a-91bc-2c4afef7d2ed" target="_blank">Jak działa hulajnoga elektryczna?</a> |
+  Neonet.pl – <a href="https://www.neonet.pl/poradniki/10003338-jak-dziala-hulajnoga-elektryczna-i-jak-z-niej-korzystac-sprawdz.html" target="_blank">Jak działa hulajnoga elektryczna i jak z niej korzystać?</a> |
+  SmartRide.pl – <a href="https://smartride.pl/elektryczna-hulajnoga-parametry-techniczne-wyjasniamy-ich-znaczenie/" target="_blank">Parametry techniczne hulajnogi elektrycznej</a> |
+  StreetBooster.pl – <a href="https://streetbooster.pl/blog/Odzyskiwanie-energii-i-hulajnogi-elektryczne-zrownowazona-jazda" target="_blank">Odzyskiwanie energii i hulajnogi elektryczne</a> |
+  EcoRajd.pl – <a href="https://ecorajd.pl/mechanizm-dzialania-hulajnogi-elektrycznej/" target="_blank">Mechanizm działania hulajnogi elektrycznej</a>
+</footer>
+
+</body>
+</html>
